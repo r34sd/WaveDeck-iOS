@@ -45,3 +45,8 @@ enter the code and drop songs or videos in. It runs only while that screen is op
 - An iPhone app can't read the Music library's protected songs, so songs are added from Files.
 - Car mode, the personal broadcast, the floating player and Arabic text are not in this version yet.
 - The presets backup uses the same account as Android.
+
+## License
+
+The code is under the [MIT License](LICENSE). It doesn't cover the songs, videos, pictures and icon in `Resources` and
+`Xcode`, or the fonts (JetBrains Mono, Plus Jakarta Sans, Space Grotesk), which keep their own licenses.
